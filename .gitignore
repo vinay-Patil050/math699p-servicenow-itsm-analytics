@@ -1,0 +1,12 @@
+# Do not commit downloaded real event data or generated model outputs
+data/raw/*
+!data/raw/.gitkeep
+outputs/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+.env
+*.joblib
+.DS_Store
